@@ -6,8 +6,12 @@ Resources in API Connect are created at the Cloud, and Provider Organization lev
 3. Notifications- Integration with Email servers for sending messages and alerts from API Connect
 4. OAuth Providers- Configure DataPower to serve as a OAuth 2.0 provider or build connections to OAuth 2.0 providers for API Security
 
-The focus of this tutorial will be on 4, where we will build a resource in API Connect that is a connection to APP ID, as an 3rd Party OAuth 2.0 Provider and then leverage APP ID for end user Authentication. The below diagram shows how the integration will work during a API Call.  
+The focus of this tutorial will be on 4, where we will build a resource in API Connect that is a connection to APP ID, as an 3rd Party OAuth 2.0 Provider and then leverage APP ID for end user Authentication. The below diagram shows how the integration will work during a API Call.
+
+1.Client Application presents the end user a login prompt, facilitated through APP ID. To mimic this behavior we have built an example APP, https://cmwalker-token.mybluemix.net/.    
 
 
 ![](https://github.com/jakobleonard/APIC-2018.1--Tutorials/blob/master/Slide1.png)
+
+
 
