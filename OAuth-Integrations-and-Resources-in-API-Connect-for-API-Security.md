@@ -1,3 +1,4 @@
+# Introduction
 The purpose of this tutorial is to introduce the concept of resources in API Connect, and also demonstrate how to leverage OAuth 2.0 providers for End User API Security in API Connect. End User in this tutorial describes 
 
 Resources in API Connect are created at the Cloud, and Provider Organization level. Resources are re-useable artifacts for API Projects and the organizations that implement them. There are 4 types of resources that can be built in API Connect:
@@ -6,12 +7,16 @@ Resources in API Connect are created at the Cloud, and Provider Organization lev
 3. Notifications- Integration with Email servers for sending messages and alerts from API Connect
 4. OAuth Providers- Configure DataPower to serve as a OAuth 2.0 provider or build connections to OAuth 2.0 providers for API Security
 
-The focus of this tutorial will be on 4, where we will build a resource in API Connect that is a connection to APP ID, as an 3rd Party OAuth 2.0 Provider and then leverage APP ID for end user Authentication. The below diagram shows how the integration will work during a API Call.
+The focus of this tutorial will be on 4, where we will build a resource in API Connect that is a connection to APP ID, as an 3rd Party OAuth 2.0 Provider and then leverage APP ID for end user Authentication. APP ID is an aggregator of OAuth 2.0 providers, so the application developer just needs to integrate with APP ID and then the end users of the application can login with a variety of authenticators (Google, Facebook, Git, etc..)  The below diagram shows how the integration will work during a API Call.
 
-1.Client Application presents the end user a login prompt, facilitated through APP ID. To mimic this behavior we have built an example APP, https://cmwalker-token.mybluemix.net/ . You can go through the OAuth flow here and retrieve an access token     
-
-
+1.Client Application presents the end user a login prompt (login with Google, Facebook, etc..), facilitated through APP ID. To mimic this behavior we have built an example APP, https://cmwalker-token.mybluemix.net/ 
+2. APP ID as the OAuth Provider validates the end users identity against the selected platform and returns the client application an access token
+3.The client initiates the   
 ![](https://github.com/jakobleonard/APIC-2018.1--Tutorials/blob/master/Slide1.png)
 
 
 
+# Tutorial:
+## Building APP ID Integration: S
+
+1. Navigate to https://console.bluemix.net/catalog/services/app-id and create an APP ID 
