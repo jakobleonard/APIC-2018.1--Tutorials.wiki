@@ -7,3 +7,4 @@ Resources in API Connect are created at the Cloud, and Provider Organization lev
 4. OAuth Providers- Configure DataPower to serve as a OAuth 2.0 provider or build connections to OAuth 2.0 providers for API Security
 
 The focus of this tutorial will be on 4, where we will build a resource in API Connect that is a connection to APP ID, as an 3rd Party OAuth 2.0 Provider and then leverage APP ID for end user Authentication. The below diagram shows how the integration will work during a API Call.  
+
