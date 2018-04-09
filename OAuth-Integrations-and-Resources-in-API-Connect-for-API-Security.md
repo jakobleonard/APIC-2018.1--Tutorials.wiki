@@ -10,7 +10,9 @@ Resources in API Connect are created at the Cloud, and Provider Organization lev
 The focus of this tutorial will be on 4, where we will build a resource in API Connect that is a connection to APP ID, as an 3rd Party OAuth 2.0 Provider and then leverage APP ID for end user Authentication. APP ID is an aggregator of OAuth 2.0 providers, so the application developer just needs to integrate with APP ID and then the end users of the application can login with a variety of authenticators (Google, Facebook, Git, etc..)  The below diagram shows how the integration will work during a API Call.
 
 1.Client Application presents the end user a login prompt (login with Google, Facebook, etc..), facilitated through APP ID. To mimic this behavior we have built an example APP, https://cmwalker-token.mybluemix.net/ 
+
 2. APP ID as the OAuth Provider validates the end users identity against the selected platform and returns the client application an access token
+
 3.The client initiates the   
 ![](https://github.com/jakobleonard/APIC-2018.1--Tutorials/blob/master/Slide1.png)
 
