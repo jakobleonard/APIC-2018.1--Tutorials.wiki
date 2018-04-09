@@ -13,7 +13,7 @@ The focus of this tutorial will be on 4, where we will build a resource in API C
 2. APP ID as the OAuth Provider validates the end users identity against the selected platform and returns the client application an access token
 3. The client application initiates the api call, providing both the client credentials and the end user authentication (the access token) as part of the api request
 4. The DataPower Gateway will validate the access token against APP ID to make sure the token is valid authenticating the end user of the application
-5-7. After validating the token the Gateway will then process the request as normal. Processing the API Request, interacting with the back-end services and returning a respond to the client application. 
+5,6,7. . After validating the token the Gateway will then process the request as normal. Processing the API Request, interacting with the back-end services and returning a respond to the client application. 
 
 ![](https://github.com/jakobleonard/APIC-2018.1--Tutorials/blob/master/Slide1.png)
 
